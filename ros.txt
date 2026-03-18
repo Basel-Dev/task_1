@@ -1,0 +1,9 @@
+ROS stands for Robot Operating System, and it focuses on the underlying logic making a robot function.
+It is essentially a net of software libraries that are relied on to make robot applications.
+
+This gives core abilities and pillars to applications like hardware abstraction, and low-level control and package management.
+ROS works in nodes that can receive and post data that can range from sensor data to actuator responses.
+
+ROS is used to implement commonly used functionality for robots like Drivers, Robotic Sensing, SLAM, Simulation Tools, and others.
+
+ROS is simply the logic and code that can make up a robot and connect every other aspect of the robot together to work.
